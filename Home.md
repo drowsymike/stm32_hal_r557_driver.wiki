@@ -1,4 +1,4 @@
-# Welcome to the `r557-sdk` wiki!
+# Welcome to the `r557_sdk` wiki!
 This wiki, along with the accompanying SDK, aims to demonstrate, explain, and provide tools for programmers to work with the R557 fingerprint scanner (the device is called the R557 Fingerprint Module in the documentation). 
 
 ## Contents (primary)
@@ -11,8 +11,8 @@ This wiki, along with the accompanying SDK, aims to demonstrate, explain, and pr
 
 ## Description and foreword
 I decided to reiterate the obvious so that if the user doesn't understand, no one will scold me:
-`r557-sdk` provides access to a library of functions and associated structural models (structures, some preprocessor directives) in the C programming language for working with the R557 module  
-(note: As of December 10, 2025, there is no code in the repository `r557-sdk` because the code for this repository is a "secondary" project within the primary project, `stm32_pk`. Now that I've finished `stm32_pk`, I can move on to the SDK. For now, I've decided to start writing documentation without uploading the source code yet. I think I'll be able to find time soon to extract the R557 code from the `stm32_pk` project);  
+`r557_sdk` provides access to a library of functions and associated structural models (structures, some preprocessor directives) in the C programming language for working with the R557 module  
+(note: As of December 10, 2025, there is no code in the repository `r557_sdk` because the code for this repository is a "secondary" project within the primary project, `stm32_pk`. Now that I've finished `stm32_pk`, I can move on to the SDK. For now, I've decided to start writing documentation without uploading the source code yet. I think I'll be able to find time soon to extract the R557 code from the `stm32_pk` project);  
   
 The SDK doesn't offer any hardware solutions (and the hardware nuances that need to be taken into account when working directly with the R557 will be described later). I just thought that maybe someone would decide that some additional hardware is needed to run the SDK code, so I decided to write that no, nothing else is needed (except for a board with a microcontroller with the R557, of course);  
   
