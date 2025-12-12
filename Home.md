@@ -2,11 +2,12 @@
 This wiki, along with the accompanying SDK, aims to demonstrate, explain, and provide tools for programmers to work with the R557 fingerprint scanner (the device is called the R557 Fingerprint Module in the documentation). 
 
 ## Contents (primary)
-1. Overview of the R557 Peripheral Module;
-2. Overview of the R557 Interfaces;
-3. Overview of the R557 System Instructions;
-4. Overview of the R557 Fingerprint Instructions;
-5. Overview of the Standard Sequence of Actions for the R557 to Read, Save, and Verify a Fingerprint.
+1. Overview of the R557 peripheral module;
+2. Overview of the R557 interfaces;
+3. Overview of the R557 operation protocol;
+4. Overview of the R557 system instructions;
+5. Overview of the R557 fingerprint instructions;
+6. Overview of the Standard Sequence of Actions for the R557 to Read, Save, and Verify a Fingerprint.
 
 ## Description and foreword
 I decided to reiterate the obvious so that if the user doesn't understand, no one will scold me:
